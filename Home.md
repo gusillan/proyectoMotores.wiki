@@ -30,7 +30,7 @@ Las opciones de configuracion son:
 		<td>campos</td>
 		<td>Array de Strings</td>
 		<td>Si</td>
-		<td>Nombres de las propiedades del objeto que se desean mostrar</td>
+		<td>Nombres de las propiedades del objeto que se desean mostrar en el modal</td>
 	</tr>
 	<tr>
 		<td>campoID</td>
