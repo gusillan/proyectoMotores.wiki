@@ -49,9 +49,12 @@ Las opciones de configuracion son:
 
 Ejemplo:
 
-ventanaRecambios = new VentanaEmergente({
-modal: 'motoresModal',
-titulo: 'Seleccionar recambio',
-campos: ['referencia', 'fabricante.nombre', 'descripcion'],
-campoID: 'idRecambio'
+<pre>
+ventanaModelo = new VentanaEmergente({
+    modal: 'modeloModal',
+    titulo: 'Búsqueda por modelo',
+    campos: ['codigo', 'descripcion'],
+    campoID: 'idModelo',
+    callback: rellenaModelo
 });
+</pre>
